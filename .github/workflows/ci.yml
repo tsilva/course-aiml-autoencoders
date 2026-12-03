@@ -29,12 +29,12 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Set up uv and Python
-        uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+      - uses: tsilva/.github/.github/actions/setup-python-uv@aa93a1f3e7d45cc53bdbe13d0c818c5f379c0306
         with:
-          version: '0.11.13'
-          python-version: ${{ matrix.python-version }}
-          enable-cache: true
+          python-version: "${{ matrix.python-version }}"
+          uv-python: "true"
+          working-directory: "${{ github.workspace }}"
+          uv-version: "0.11.13"
 
       - name: Install locked dependencies
         run: uv sync --frozen
