@@ -20,7 +20,7 @@ flat magenta backgrounds with the installed ImageGen chroma-key helper, using
 `--auto-key border --tolerance 64 --edge-contract 1 --despill`. A hard matte
 preserves violet interior tiles that the helper's soft matte treated as spill.
 
-Exports use the `create-image-assets` skill's `scripts/derive_assets.py`, with
+Exports use the `private-skills_create-image-assets` skill's `scripts/derive_assets.py`, with
 all three sources, project name `AI/ML Course: Autoencoders`, and target
 `web-seo`. After export, the root logo is cropped and padded, its dimensions
 are reconciled in the manifest, and the ICO is saved from the 48 px image with
