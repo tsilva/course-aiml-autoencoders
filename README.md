@@ -6,6 +6,12 @@
   <!-- repo-tagline:end -->
 </p>
 
+<p align="center">
+  <a href="https://github.com/tsilva/course-aiml-autoencoders/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/tsilva/course-aiml-autoencoders/ci.yml?branch=main&amp;label=CI" alt="CI workflow status on main" /></a>
+  <a href="https://github.com/tsilva/course-aiml-autoencoders/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11%E2%80%933.13-blue" alt="Python 3.11–3.13" /></a>
+  <a href="https://github.com/tsilva/course-aiml-autoencoders/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT license" /></a>
+</p>
+
 Learn autoencoders, VAEs, and VQ-VAEs through 14 executable Python notebooks.
 Predict what an experiment will do, run it, and inspect the result.
 
